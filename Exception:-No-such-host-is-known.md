@@ -7,6 +7,6 @@ If your network does not provide DNS name resolution for your Harmony Hub you'll
 
 The issue is with `agsXMPP.net.ClientSocket.Connect()` making a call to `Dns.GetHostEntry()`.
 
-SOLUTION: Add a line in your hosts file (located in `%WINDIR%\system32\drivers\etc`) mapping the Harmony Hub's IP to a name.
+SOLUTION: Add a line in your hosts file (located in `%WINDIR%\system32\drivers\etc`) mapping the Harmony Hub's IP to a name. For example:
 
-
+`192.168.0.50     HarmonyHub`
