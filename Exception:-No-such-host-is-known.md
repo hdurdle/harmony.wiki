@@ -1,4 +1,4 @@
-If your network does not provide DNS for your harmony device you'll see:
+If your network does not provide DNS name resolution for your Harmony Hub you'll see this error when connecting to the IP:
 
 `Unhandled Exception: System.Net.Sockets.SocketException: No such host is known`
 `at System.Net.Dns.InternalGetHostByAddress(IPAddress address, Boolean includeIPv6)`
